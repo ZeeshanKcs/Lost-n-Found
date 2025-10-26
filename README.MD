@@ -1,0 +1,2 @@
+Created an efficient, accessible platform to address fragmented lost item tracking on campus. By leveraging accessible, no-code tools, this project significantly reduces the time and stress associated with item recovery. The system's automated filtering logic guarantees a clean, up-to-the-minute list for users, improving item return rates and streamlining administrative tasks for facility staff.
+https://sites.google.com/view/campus-recover-hub/home
